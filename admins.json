@@ -1,0 +1,12 @@
+[
+  {
+    "adminId": "INST_001",
+    "name": "Demo Institute",
+    "passwordHash": "fcf730b6d95236ecd3c9fc2d92d7b6b2bb061514961aec041d6c7a7192f592e4"
+  },
+  {
+    "adminId": "INST_002",
+    "name": "INST_2",
+    "passwordHash": "390d4757bf1b75e305984c99cdedfb1e7c201a2d143a53cfbc35075fa5f9a56f"
+  }
+]

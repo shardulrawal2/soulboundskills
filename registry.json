@@ -1,0 +1,127 @@
+[
+  {
+    "certificateId": "a8ce09fe-5d7b-42a7-90bd-17e24d9544d4",
+    "hash": "4efc8969e6b15ade784003ec7970e4227e2cbc5cfeedb52a13b836d9a1c0473c",
+    "ownerId": "USER_123",
+    "issuer": "Demo Institute"
+  },
+  {
+    "certificateId": "d834d5c8-8773-4717-8791-87a349c76bfe",
+    "hash": "6263da8fafbfdf8d628b79f00b1089fce7c9a436b2b2a4edbcf017f5adb562b4",
+    "ownerId": "USER_VERIFY_TEST",
+    "issuer": "Test Institute"
+  },
+  {
+    "certificateId": "f8ad167d-39fa-46e2-9064-e3c7fe9d3a20",
+    "hash": "d5e66a65df22e1d0aa7fdf313406199908f0905ded9ce60bf56bd2879061bac9",
+    "ownerId": "USER_123TEST_USER",
+    "issuer": "Demo InstituteAutomated Tester"
+  },
+  {
+    "certificateId": "9b835a04-a470-4071-97e4-9ddf048353ee",
+    "hash": "0581547e9df43a7504f8b2654cca41e6aac3ad0adbf371220c5d90537bdd22fc",
+    "ownerId": "TEST_USER",
+    "issuer": "Automated Tester"
+  },
+  {
+    "certificateId": "cf7f2434-c646-46ce-9377-8c98b2b267f0",
+    "hash": "cbe17fb4fd93eae45451f495ae05cf44a86100fb3fbf02bdeb1da2a9e7b2d6cd",
+    "ownerId": "TEST_USER",
+    "issuer": "Automated Tester"
+  },
+  {
+    "certificateId": "f1183814-016e-4c9b-aaed-10fbb91f3c66",
+    "hash": "91a636eb8df2a5df2e498b8d9dc0d2f06b7126920d22b14baa7d0975d8782473",
+    "ownerId": "TEST_USER",
+    "issuer": "Automated Tester"
+  },
+  {
+    "certificateId": "992879ba-e535-4571-9207-aa583d83b08f",
+    "hash": "dab4ecc66f654988631eadacfbecd405bce6f36ebc8b8d132037a86fb16e8eb8",
+    "ownerId": "PDF_USER",
+    "issuer": "PDF_ISSUER",
+    "type": "PDF",
+    "issuedAt": "2026-02-07T11:39:48.117Z"
+  },
+  {
+    "certificateId": "3a6d72ab-c91e-4be9-a252-cc4fa07259c9",
+    "hash": "5460c3d8904d5811d3dea9db24bd66c57f3eb89474ae2920ea8bedc4db847018",
+    "ownerId": "USER_123",
+    "issuer": "Demo Institute",
+    "type": "PDF",
+    "issuedAt": "2026-02-07T12:06:05.036Z"
+  },
+  {
+    "certificateId": "8e483a07-64bc-4b4f-9347-a04d996cf9d4",
+    "hash": "5460c3d8904d5811d3dea9db24bd66c57f3eb89474ae2920ea8bedc4db847018",
+    "ownerId": "USER_123",
+    "issuer": "Demo Institute",
+    "type": "PDF",
+    "issuedAt": "2026-02-07T12:18:54.800Z"
+  },
+  {
+    "certificateId": "79e5e065-8986-4606-a6e7-f624e33a20ea",
+    "hash": "8152453f3348114c00ff9bedbd1682104e57d0140294948ac9e21d230e7386f1",
+    "ownerId": "TD",
+    "issuer": "CBSE",
+    "type": "PDF",
+    "status": "ACTIVE",
+    "issuedAt": "2026-02-07T17:47:30.133Z"
+  },
+  {
+    "certificateId": "f38cb819-7847-4904-aaf3-edd2e3377b35",
+    "hash": "8152453f3348114c00ff9bedbd1682104e57d0140294948ac9e21d230e7386f1",
+    "ownerId": "12345678",
+    "issuer": "Demo Institute",
+    "adminId": "INST_001",
+    "type": "PDF",
+    "status": "ACTIVE",
+    "issuedAt": "2026-02-07T19:43:21.930Z"
+  },
+  {
+    "certificateId": "3f67199d-ad05-4e70-8f7b-fc656942789c",
+    "hash": "8152453f3348114c00ff9bedbd1682104e57d0140294948ac9e21d230e7386f1",
+    "ownerId": "qwerty",
+    "issuer": "INST_2",
+    "adminId": "INST_002",
+    "type": "PDF",
+    "status": "ACTIVE",
+    "issuedAt": "2026-02-07T20:04:41.075Z"
+  },
+  {
+    "certificateId": "b761bcc4-8d13-43ce-bedd-e036a99c8b2d",
+    "hash": "224f6d9f0f3cf07789e5002d94329ecac041c9338758ed69d3fa3da2e76cbf9a",
+    "ownerId": "qwertyu",
+    "issuer": "INST_2",
+    "adminId": "INST_002",
+    "type": "PDF",
+    "status": "REVOKED",
+    "issuedAt": "2026-02-07T21:03:31.296Z",
+    "revokedBy": "INST_002",
+    "revokedAt": "2026-02-07T23:31:52.946Z"
+  },
+  {
+    "certificateId": "7f1ff139-5409-4ecd-a539-6315b7ef1183",
+    "hash": "8152453f3348114c00ff9bedbd1682104e57d0140294948ac9e21d230e7386f1",
+    "ownerId": "123456",
+    "issuer": "INST_2",
+    "adminId": "INST_002",
+    "type": "PDF",
+    "status": "ACTIVE",
+    "issuedAt": "2026-02-07T23:30:36.730Z",
+    "ots": {
+      "enabled": false
+    },
+    "ethereum": {
+      "enabled": true,
+      "mock": true,
+      "network": "Ethereum",
+      "chain": "Sepolia",
+      "txHash": "0x775382da377465f646c2cda993c09ba4774da23023fbe71b1f68d1979472d776",
+      "blockNumber": 1491217,
+      "confirmations": 12,
+      "status": "CONFIRMED",
+      "anchoredAt": "2026-02-07T23:30:36.730Z"
+    }
+  }
+]
